@@ -1,17 +1,21 @@
-<p align="center"><img src="https://raw.githubusercontent.com/backslash-app/backslash/main/docs/media/logo.svg" width="96" alt="Backslash logo"/></p>
-
-<h1 align="center">Backslash extensions</h1>
+<p align="center"><img src="docs/banner.png" width="100%" alt="Backslash extensions: your whole stack, one keystroke away. Build yours in an afternoon."/></p>
 
 <p align="center">The extensions of <a href="https://www.getbackslash.com">Backslash</a>, the launcher for Linux,<br/>
 and everything you need to write your own: an afternoon is plenty.</p>
 
 <p align="center">
-  <a href="https://www.getbackslash.com"><b>getbackslash.com</b></a> ·
-  <a href="#build-your-first-extension"><b>Build an extension</b></a> ·
-  <a href="#cheat-sheet">Cheat sheet</a> ·
-  <a href="#publish-it">Publish</a> ·
-  <a href="#first-party-extensions">All extensions</a> ·
-  <a href="https://github.com/backslash-app/backslash/blob/main/docs/EXTENSIONS.md">Full guide</a>
+  <a href="https://www.getbackslash.com/extensions"><img src="https://img.shields.io/badge/browse-getbackslash.com%2Fextensions-ff5ad9?style=flat-square&labelColor=0b0910" alt="Browse the extensions on getbackslash.com"/></a>
+  <a href="https://github.com/backslash-app/backslash/blob/main/docs/EXTENSIONS.md"><img src="https://img.shields.io/badge/api-TypeScript-e81cff?style=flat-square&labelColor=0b0910" alt="Extension API: TypeScript"/></a>
+  <a href="https://deno.com"><img src="https://img.shields.io/badge/sandbox-Deno-7a22d6?style=flat-square&labelColor=0b0910" alt="Sandboxed by Deno"/></a>
+</p>
+
+<p align="center">
+  <a href="https://www.getbackslash.com"><code>./website</code></a>&nbsp;
+  <a href="#build-your-first-extension"><code>./build-an-extension</code></a>&nbsp;
+  <a href="#cheat-sheet"><code>./cheat-sheet</code></a>&nbsp;
+  <a href="#publish-it"><code>./publish</code></a>&nbsp;
+  <a href="#first-party-extensions"><code>./all-extensions</code></a>&nbsp;
+  <a href="https://github.com/backslash-app/backslash/blob/main/docs/EXTENSIONS.md"><code>./full-guide</code></a>
 </p>
 
 ---
